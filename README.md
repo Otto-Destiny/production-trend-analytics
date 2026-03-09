@@ -1,9 +1,9 @@
 # Production Trend Analytics for Forecasting
 
+![Oil rate vs time for multiple wells](images/cell_044_output_00_plotly.png)
+
 Applied production analytics workflow for upstream operations teams, built from daily well-level oil, gas, and water history.  
 The notebook combines engineering diagnostics and data-science methods to move from raw production data to forecasting-ready signals and portfolio-level decision metrics.
-
-**Author:** Destiny Otto
 
 ## Why This Project Matters
 
@@ -101,13 +101,13 @@ python scripts/extract_notebook_images.py Notebook1.ipynb --output images
 
 ## Example Outputs
 
-**Interactive oil-rate trend view**
+**Polynomial curve fitting of oil-rate trend**
 
-![Interactive oil-rate trend](docs/figures/oil_rate_interactive_timeseries.png)
+![Polynomial curve fitting of oil-rate trend](images/cell_041_output_00_plotly.png)
 
-**Active wells versus annual total production**
+**Cumulative Production Rates**
 
-![Active wells vs total production](docs/figures/active_wells_vs_total_production.png)
+![cumulative production rates](images/cell_034_output_00_plotly.png)
 
 ## Production Engineering Use Cases
 
@@ -119,3 +119,7 @@ python scripts/extract_notebook_images.py Notebook1.ipynb --output images
 ## License
 
 This project is released under the **MIT License**. See [LICENSE](LICENSE).
+
+## Credits
+
+**Author:** Destiny Otto
